@@ -229,8 +229,7 @@ const Config = {
          "5-54"     // Space Phantasmoon V
     ], 
 
-    webAppVersion: "20261119"
+    webAppVersion: "20261213"
 };
 
 Config.cookieName = `${Config.webAppVersion}_update`;
-
