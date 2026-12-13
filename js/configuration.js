@@ -227,8 +227,6 @@ const Config = {
     // release schedule in Japan.
     lasagnablacklist: [ 
          "5-54"     // Space Phantasmoon V
-        ,"5-53"     // Louhi
-        ,"4-41"     // Abigail Williams (Santa)
     ], 
 
     webAppVersion: "20261119"
