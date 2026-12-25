@@ -2041,6 +2041,16 @@
         "stype": 3,
         "img": true,
         "imgpath": "./img/servants/487.png"
+      },
+      {
+        "id": "5-7I",
+        "name": "Jeanne d'Arc Alter Santa",
+        "class": "lancer",
+        "game_id": "488",
+        "maxcopy": 5,
+        "stype": 3,
+        "img": true,
+        "imgpath": "./img/servants/488.png"
       }
     ]
   },
@@ -4015,6 +4025,16 @@
         "stype": 4,
         "img": true,
         "imgpath": "./img/servants/486.png"
+      },
+      {
+        "id": "4-5E",
+        "name": "Amakusa Shirō (Santa)",
+        "class": "caster",
+        "game_id": "489",
+        "maxcopy": 5,
+        "stype": 4,
+        "img": true,
+        "imgpath": "./img/servants/489.png"
       }
     ]
   },

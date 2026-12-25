@@ -225,11 +225,13 @@ const Config = {
     // unintended units were showing up. This blacklist hack should also
     // work if any new units are released outside of their original
     // release schedule in Japan.
+    // Leaving this here for now in case it needs to be used again in the
+    // future if Aniplex/Lasaña decide to release units in NA outside of
+    // their original JP release schedule.
     lasagnablacklist: [ 
-         "5-54"     // Space Phantasmoon V
     ], 
 
-    webAppVersion: "20261213a"
+    webAppVersion: "20261225"
 };
 
 Config.cookieName = `${Config.webAppVersion}_update`;
